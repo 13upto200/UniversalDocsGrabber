@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 [English](#english) | [Deutsch](#deutsch)
 
 ---
@@ -25,11 +29,7 @@ If you discover a security vulnerability or potential data leak in UniversalDocs
    Navigate to [Report a vulnerability](https://github.com/doc-bricks/UniversalDocsGrabber/security/advisories/new) in the GitHub repository to file a confidential report.
 2. **Direct Contact:**
    Send an encrypted or confidential email to:
-   - `security@doc-bricks.org`
-   - `security@open-bricks.org`
-   - `security@ellmos.ai`
-   - `support@lukasgeiger.com`
-   - `lukas@open-bricks.org`
+   - `kontakt@lukas-geiger-ai.de`
 
 Include as much information as possible:
 - Detailed description and reproduction steps
@@ -81,11 +81,7 @@ Wenn Sie eine Sicherheitslücke oder einen potenziellen Datenabfluss in Universa
    Navigieren Sie im GitHub-Repository zu [Schwachstelle melden (Security Advisory)](https://github.com/doc-bricks/UniversalDocsGrabber/security/advisories/new) für einen vertraulichen Bericht.
 2. **Direkter Kontakt:**
    Senden Sie eine E-Mail an:
-   - `security@doc-bricks.org`
-   - `security@open-bricks.org`
-   - `security@ellmos.ai`
-   - `support@lukasgeiger.com`
-   - `lukas@open-bricks.org`
+   - `kontakt@lukas-geiger-ai.de`
 
 Bitte fügen Sie Ihrem Bericht folgende Details bei:
 - Schritte zur Reproduktion der Schwachstelle

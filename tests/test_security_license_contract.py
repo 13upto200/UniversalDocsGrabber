@@ -18,7 +18,7 @@ def test_dependency_security_minimum_floors() -> None:
     assert "pypdf>=4.0.0" in pyproject
     assert "Pillow>=10.4.0" in pyproject
     assert "keyring>=25.0.0" in pyproject
-    assert "support@lukasgeiger.com" in pyproject
+    assert "kontakt@lukas-geiger-ai.de" in pyproject
 
     # Optional dependencies sections in pyproject.toml
     assert "[project.optional-dependencies]" in pyproject
@@ -175,10 +175,7 @@ def test_security_policy_bilingual_and_sla() -> None:
 
     assert "## Deutsch" in sec
     assert "## English" in sec
-    assert "security@open-bricks.org" in sec
-    assert "security@doc-bricks.org" in sec
-    assert "security@ellmos.ai" in sec
-    assert "support@lukasgeiger.com" in sec
+    assert "kontakt@lukas-geiger-ai.de" in sec
     assert "https://github.com/doc-bricks/UniversalDocsGrabber/security/advisories/new" in sec
     assert "48 Stunden" in sec or "48 hours" in sec
     assert "5 Werktagen" in sec or "5 business days" in sec

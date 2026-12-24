@@ -15,7 +15,7 @@ Welcome! We welcome contributions to `UniversalDocsGrabber` (Local-first email a
 6. **Graceful Degradation (`INV-FALL-06`)**: Soft fallbacks ensure the tool continues operating reliably even when external tools (Word, Poppler, Tesseract OCR) are unavailable.
 7. **Zero-Dependency Static PWA (`INV-PWA-07`)**: The `web_companion/` companion operates strictly offline with zero external npm or CDN dependencies.
 8. **100% Permissive Open Source (`INV-LIC-08`)**: UniversalDocsGrabber is released under the MIT License; all direct runtime dependencies are permissive, and PySide6 is dynamically linked under LGPLv3. Zero copyleft contamination.
-9. **48h Security & Governance SLA (`INV-SLA-09`)**: Maintain 48h acknowledgement and 5-business-day triage commitments for security reports per `SECURITY.md`.
+9. **48h Security & Governance SLA (`INV-SLA-09`)**: Maintain 48h acknowledgement and 5-business-day triage goals for security reports per `SECURITY.md`.
 10. **Bilingual Contract Parity (`INV-PAR-10`)**: Maintain synchronized structural and navigational parity across `README.md` and `README-DE.md` (18-point dual anchors `sec-01` through `sec-18`).
 11. **Version Freeze Discipline (`T-20260920-167562623`)**: Version `1.1.7` is strictly frozen across all manifests. Do not bump the version string. Document all advancements under `## [Unreleased]` in `CHANGELOG.md`.
 12. **Clean Code & Regression Testing**: Every feature or fix must include regression tests in `tests/`. Keep test coverage at 100% pass rate.
@@ -62,7 +62,7 @@ git diff -G"version = "
 6. **Sanfte Fehlerdegradation (`INV-FALL-06`)**: Fehlende Drittwerkzeuge (Microsoft Word, Poppler, Tesseract OCR) führen zu verständlichen Warnungen statt zu Systemabstürzen.
 7. **Autarker Web/PWA-Begleiter (`INV-PWA-07`)**: Die Web-Begleitanwendung (`web_companion/`) kommt ohne externe npm-Pakete oder CDNs aus und ist vollständig offline-fähig.
 8. **100% Zulässiger Open-Source-Stack (`INV-LIC-08`)**: UniversalDocsGrabber steht unter der MIT-Lizenz. Alle Abhängigkeiten sind permissiv lizenziert; PySide6 ist dynamisch nach LGPLv3 eingebunden. Reiner Zero-Copyleft Schutz.
-9. **48h Sicherheits- & Governance-SLA (`INV-SLA-09`)**: Verbindliche Erstbestätigung binnen 48 Stunden und Triage binnen 5 Werktagen gemäß `SECURITY.md`.
+9. **48h Sicherheits- & Governance-SLA (`INV-SLA-09`)**: Angestrebte Erstbestätigung binnen 48 Stunden und Triage binnen 5 Werktagen gemäß `SECURITY.md`.
 10. **Zweisprachige Vertragsparität (`INV-PAR-10`)**: Synchrone 18-Punkte-Navigationsparität mit dualen HTML-Ankern (`sec-01` bis `sec-18`) über `README.md` und `README-DE.md`.
 11. **Strikte Versions-Freeze-Disziplin (`T-20260920-167562623`)**: Version `1.1.7` bleibt in allen Manifesten eingefroren. Keine Versionserhöhung vornehmen; alle Änderungen unter `## [Unreleased]` in `CHANGELOG.md` festhalten.
 12. **Testabdeckung & Regressionstests**: Für jede Verhaltensänderung ist ein Vertragstest in `tests/` zu ergänzen. Die Testsuite muss zu 100% grün bleiben.

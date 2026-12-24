@@ -18,21 +18,15 @@ Postfach-zu-Ordner-Prozesse, bei denen ein schweres Cloud-DMS überdimensioniert
 
 [![Version: 1.1.7](https://img.shields.io/badge/Version-1.1.7-blue.svg)](pyproject.toml)
 [![CI](https://github.com/doc-bricks/UniversalDocsGrabber/actions/workflows/ci.yml/badge.svg)](https://github.com/doc-bricks/UniversalDocsGrabber/actions/workflows/ci.yml)
-[![Contract-Tests](https://img.shields.io/badge/contract--tests-116%20bestanden-brightgreen.svg)](tests/)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-yellow.svg)](LICENSE)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Plattform](https://img.shields.io/badge/plattform-Windows%20%7C%20macOS%20%7C%20Linux-blue)](https://github.com/doc-bricks/UniversalDocsGrabber)
 [![Python](https://img.shields.io/badge/python-3.8%20%7C%203.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-purple.svg)](llms.txt)
-[![Datenschutz](https://img.shields.io/badge/Datenschutz-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](README-DE.md#sec-11)
 [![Sicherheit](https://img.shields.io/badge/Sicherheit-RunAsInvoker%20%7C%20Keyring-blue.svg)](SECURITY.md)
-[![Sicherheits-SLA](https://img.shields.io/badge/Sicherheits--SLA-48h%20%7C%205d%20Triage-brightgreen.svg)](SECURITY.md)
-[![Drittanbieter-Lizenzen](https://img.shields.io/badge/Drittanbieter--Lizenzen-100%25%20Zul%C3%A4ssig-blue.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
-[![Marketing-Log](https://img.shields.io/badge/Marketing--Log-Aktiv%20%7C%20Gepr%C3%BCft-blue.svg)](MARKETING-LOG.txt)
 [![doc-bricks](https://img.shields.io/badge/organisation-doc--bricks-blue.svg)](https://github.com/doc-bricks)
 [![open-bricks](https://img.shields.io/badge/%F0%9F%A7%B1_ecosystem-open--bricks-blue)](https://github.com/open-bricks)
-[![Geprüft](https://img.shields.io/badge/Gepr%C3%BCft-2026--10--31-informational.svg)](MARKETING-LOG.txt)
 [![Letzte Prüfung](https://img.shields.io/badge/Letzte--Pr%C3%BCfung-2026--10--31-informational.svg)](llms.txt)
 
 ---
@@ -42,7 +36,7 @@ Postfach-zu-Ordner-Prozesse, bei denen ein schweres Cloud-DMS überdimensioniert
 - [1. Überblick & Zweck](#1-ueberblick--zweck)
 - [2. Kernfunktionen & Architektur](#2-kernfunktionen--architektur)
 - [3. Zielgruppen & Suchintentionen](#3-zielgruppen--suchintentionen)
-- [4. Vergleichsmatrix gegenüber Alternativen](#4-vergleichsmatrix-gegenueber-alternativen)
+- [4. Eigenschaften im Überblick](#4-vergleichsmatrix-gegenueber-alternativen)
 - [5. Governance- & Laufzeit-Invarianten](#5-governance--laufzeit-invarianten)
 - [6. Visuelle Systemarchitektur & Ablaufdiagramm](#6-visuelle-systemarchitektur--ablaufdiagramm)
 - [7. End-to-End Dokumenten-Lebenszyklus](#7-end-to-end-dokumenten-lebenszyklus)
@@ -137,7 +131,7 @@ Kommerzielle Cloud-Dienste (DocuWare, Dext, Rossum) verlangen Vollzugriff auf ve
 | - Unprivilegierte Benutzer-Ausführung (`RunAsInvoker`): Keine Administrator-Rechte     |
 | - Subprozess-Isolation: Tesseract OCR & Poppler isoliert über Betriebssystem-CLI       |
 | - Level 1 Text-SBOM: `THIRD_PARTY_LICENSES.txt` & Vollständige Invarianten-Matrix      |
-| - Gesetzlicher Haftungshinweis: § 521 BGB Gefälligkeitsrecht & Verbindliche 48h SLA    |
+| - Gesetzlicher Haftungshinweis: § 521 BGB Gefälligkeitsrecht & Angestrebte 48h SLA    |
 +========================================================================================+
 ```
 
@@ -187,33 +181,23 @@ UniversalDocsGrabber löst gezielt akute Automations- und Compliance-Engpässe v
 - **Angewandte Lösung:** Standardisiertes `docsgrabber-library-v1.json`-Exportschema, maschinenlesbarer `llms.txt`-Kontext und robuste Fehlerbehandlung.
 - **Typischer Ablauf:** Desktop-App läuft im Hintergrund -> schreibt bereinigten JSON-Index -> lokale KI-Agenten nutzen den Index für semantische Recherchen.
 
-### Relevante Suchbegriffe
-
-**DACH-spezifische Suchbegriffe mit hoher Absicht (Deutsch):**
-`E-Mail Anhänge automatisch herunterladen lokal`, `IMAP Dokumenten Downloader Open Source`, `Rechnungen aus E-Mails extrahieren Software`, `Rechnungsablage automatisieren Windows`, `Mail Anhang PDF Konverter OCR Tesseract`, `DSGVO konforme Dokumentenablage E-Mail`, `Lokales E-Mail Archiv ohne Cloud`, `Duplikate Erkennung E-Mail Anhänge SHA-256`, `PWA Dokumenten Übersicht offline`, `UniversalDocsGrabber doc-bricks`.
-
-**Globale Suchbegriffe mit hoher Absicht (Englisch):**
-`email attachment downloader windows`, `local-first IMAP document organizer`, `automatic invoice email extractor python`, `gmail attachment archive tool offline`, `pyside6 mail attachment grabber`, `email to pdf ocr tesseract batch`, `open source document grabber no cloud`, `sha256 email attachment deduplicator`, `offline pwa document review companion`, `zero egress mailbox document scanner`.
-
 ---
 
 <a id="sec-04"></a><a id="4-vergleichsmatrix-gegenueber-alternativen"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a><a id="vergleichsmatrix-gegenüber-alternativen"></a><a id="4-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a>
-## 4. Vergleichsmatrix gegenüber Alternativen
+## 4. Eigenschaften im Überblick
 
-UniversalDocsGrabber schließt die Lücke zwischen fehleranfälligen Ad-hoc-Skripten, ressourcenhungrigen Enterprise-DMS-Suiten und datenschutzbedenklichen Cloud-SaaS-Plattformen:
-
-| Architektur- & Betriebsdimension | UniversalDocsGrabber | Cloud SaaS (DocuWare / Dext / Rossum) | Enterprise DMS (Paperless-ngx / Mayan) | Klassische Mail-Clients (Thunderbird / Outlook Regeln) | Eigene Skripte (Fetchmail / Python CLI) |
-|---|---|---|---|---|---|
-| **1. Datenspeicherung & Betrieb** | **100% Lokal** (`INV-LOCAL-01`), Zero-Egress, Air-Gap-fähig | Cloud Mandantenserver, zwingender Dokumenten-Upload | Eigener Server / Docker-Daemon, erfordert Infrastruktur | Lokaler Client, aber keine Extraktions-Pipeline | Lokale Workstation, manuelle Ausführung |
-| **2. Sicherheits- & Rechtegrenze** | **Unprivilegierter Modus** (`INV-SEC-02`, `RunAsInvoker`) | Drittanbieter-Vertrauensgrenze, Shared Multi-Tenant | Root-/Docker-Rechte erforderlich, offene Ports | Unprivilegierter Desktop-Modus | Abhängig von Skript-Berechtigungen |
-| **3. Passwort- & Tresorverwaltung** | **Windows Credential Vault** via `keyring` (`INV-CRED-03`) | Zentrale SaaS-Datenbank, Cloud-Token-Exposition | Server-Umgebungsvariablen oder Datenbank | Passwortspeicher im Profilordner | Klartextdateien (`.netrc`, `.fetchmailrc`) |
-| **4. OCR-Engine & Texterkennung** | **Integriertes Tesseract & Poppler** lokal | Cloud Vision API / proprietäre SaaS-OCR | Celery-Container mit Tesseract auf Server | Keine (erfordert manuelle Bearbeitung) | Manuelle CLI-Verkettung (`tesseract` CLI) |
-| **5. PDF-Normalisierung** | **Automatisch** (Word via `win32com`/`docx2pdf`, TXT, Bilder) | Proprietäre Konverter auf Cloud-Servern | LibreOffice / ImageMagick Daemon auf Server | Keine (speichert nur Roh-Anhang) | Keine oder instabile Bash-Skripte |
-| **6. Deduplizierungs-Engine** | **Kryptografischer SHA-256** Inhalts-Hash (`INV-HASH-05`) | Datenbank-Index & Heuristik | Prüfsummen-Index in Datenbank | Keine (überschreibt Dateien oder nummeriert) | Keine oder manuelle Skripte |
-| **7. Mobiler Prüf-Begleiter** | **Redigierte statische PWA** (`INV-PWA-07`, 0 Zugangsdaten) | Proprietäre App mit dauerhaftem Cloud-Zwang | Web-Portal (erfordert VPN oder offenen Port) | Mobiler Mail-Client (volle Zugangsdaten) | Keine |
-| **8. Automatisierung & Zeitplan** | **Integrierter Scheduler** (15m–24h) mit Sperre | Kontinuierliche Cloud-Abfragen & Webhooks | Cronjob oder Celery-Worker auf Server | Nur aktiv, solange Mail-Programm geöffnet ist | Task Scheduler / Crontab |
-| **9. Datenschutz & DSGVO** | **DSGVO-konform durch Design** (0 externe Auftragsverarbeiter) | Erfordert Auftragsverarbeitungsvertrag (AVV) | DSGVO-konform bei abgesichertem Server | Abhängig vom Mail-Provider | Lokal, aber unstrukturierte Logs |
-| **10. Softwarefreiheit & Lizenz** | **100% Permissiv MIT** + LGPLv3 dynamisch (`INV-LIC-08`) | Proprietäres Abo ($$$/Monat) | Open Source (GPLv3 / AGPLv3) oder Open Core | MPL 2.0 (Thunderbird) / Proprietär (Outlook) | Open Source / Ungepflegt |
+| Architektur- & Betriebsdimension | UniversalDocsGrabber |
+|---|---|
+| **1. Datenspeicherung & Betrieb** | **100% Lokal** (`INV-LOCAL-01`), Zero-Egress, Air-Gap-fähig |
+| **2. Sicherheits- & Rechtegrenze** | **Unprivilegierter Modus** (`INV-SEC-02`, `RunAsInvoker`) |
+| **3. Passwort- & Tresorverwaltung** | **Windows Credential Vault** via `keyring` (`INV-CRED-03`) |
+| **4. OCR-Engine & Texterkennung** | **Integriertes Tesseract & Poppler** lokal |
+| **5. PDF-Normalisierung** | **Automatisch** (Word via `win32com`/`docx2pdf`, TXT, Bilder) |
+| **6. Deduplizierungs-Engine** | **Kryptografischer SHA-256** Inhalts-Hash (`INV-HASH-05`) |
+| **7. Mobiler Prüf-Begleiter** | **Redigierte statische PWA** (`INV-PWA-07`, 0 Zugangsdaten) |
+| **8. Automatisierung & Zeitplan** | **Integrierter Scheduler** (15m–24h) mit Sperre |
+| **9. Datenschutz & DSGVO** | **DSGVO-konform durch Design** (0 externe Auftragsverarbeiter) |
+| **10. Softwarefreiheit & Lizenz** | **100% Permissiv MIT** + LGPLv3 dynamisch (`INV-LIC-08`) |
 
 ---
 
@@ -525,4 +509,4 @@ Die Bereitstellung dieser Software und der zugehörigen Dokumentation erfolgt un
 
 ### Sicherheits-SLA
 
-Sicherheitsrelevante Hinweise können vertraulich an `security@open-bricks.org`, `security@ellmos.ai` oder `support@lukasgeiger.com` gesendet werden. Eingänge werden innerhalb von **48 Stunden** bestätigt; die Risikobewertung erfolgt binnen **5 Werktagen**.
+Sicherheitsrelevante Hinweise können vertraulich an `kontakt@lukas-geiger-ai.de` gesendet werden. Eingänge werden innerhalb von **48 Stunden** bestätigt; die Risikobewertung erfolgt binnen **5 Werktagen**.
