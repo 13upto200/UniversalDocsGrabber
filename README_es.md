@@ -21,15 +21,10 @@ de buzón a carpeta donde un sistema de documentos en la nube completo resultar�
 [![Plataforma](https://img.shields.io/badge/plataforma-Windows%20%7C%20macOS%20%7C%20Linux-blue)](https://github.com/doc-bricks/UniversalDocsGrabber)
 [![Python](https://img.shields.io/badge/python-3.8%20%7C%203.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-purple.svg)](llms.txt)
-[![Local-First](https://img.shields.io/badge/Privacidad-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](README_es.md#sec-11)
 [![Seguridad](https://img.shields.io/badge/Seguridad-RunAsInvoker%20%7C%20Keyring-blue.svg)](SECURITY.md)
-[![SLA de Seguridad](https://img.shields.io/badge/SLA%20de%20Seguridad-48h%20%7C%205d%20triage-brightgreen.svg)](SECURITY.md)
-[![Licencias de terceros](https://img.shields.io/badge/Licencias%20de%20terceros-100%25%20Permisivas-blue.svg)](THIRD_PARTY_LICENSES.md)
 [![SBOM Nivel 1: Texto plano](https://img.shields.io/badge/SBOM%20Nivel%201-Texto%20Plano-blue.svg)](THIRD_PARTY_LICENSES.txt)
-[![Registro de Marketing](https://img.shields.io/badge/Registro%20de%20Marketing-Activo%20%7C%20Auditado-blue.svg)](MARKETING-LOG.txt)
 [![doc-bricks](https://img.shields.io/badge/organizaci%C3%B3n-doc--bricks-blue.svg)](https://github.com/doc-bricks)
 [![open-bricks](https://img.shields.io/badge/%F0%9F%A7%B1_ecosistema-open--bricks-blue)](https://github.com/open-bricks)
-[![Verificado](https://img.shields.io/badge/Verificado-2026--10--01-informational.svg)](MARKETING-LOG.txt)
 [![Última comprobación](https://img.shields.io/badge/%C3%9Altima%20comprobaci%C3%B3n-2026--10--01-informational.svg)](llms.txt)
 
 ---
@@ -39,7 +34,7 @@ de buzón a carpeta donde un sistema de documentos en la nube completo resultar�
 - [1. Visión general y por qué existe](#1-overview--why-this-exists)
 - [2. Capacidades clave y arquitectura](#2-key-capabilities--architecture)
 - [3. Perfiles objetivo y descubribilidad de alta intención](#3-target-personas--high-intent-discoverability)
-- [4. Matriz comparativa frente a alternativas](#4-comparative-matrix-vs-alternatives)
+- [4. Características de un vistazo](#4-comparative-matrix-vs-alternatives)
 - [5. Gobernanza e invariantes de tiempo de ejecución](#5-governance--runtime-invariants)
 - [6. Arquitectura visual y diagrama de flujo](#6-visual-architecture--flowchart)
 - [7. Flujo del ciclo de vida del documento](#7-document-lifecycle-flow)
@@ -198,22 +193,20 @@ UniversalDocsGrabber ha sido diseñado expresamente para resolver cuellos de bot
 ---
 
 <a id="sec-04"></a><a id="4-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="4-vergleichsmatrix-gegenueber-alternativen"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a><a id="vergleichsmatrix-gegenüber-alternativen"></a><a id="4-matriz-comparativa-frente-a-alternativas"></a><a id="matriz-comparativa-frente-a-alternativas"></a>
-## 4. Matriz comparativa frente a alternativas
+## 4. Características de un vistazo
 
-UniversalDocsGrabber ocupa un nicho operativo distintivo entre scripts ad-hoc frágiles, pesadas suites DMS empresariales y servicios SaaS en la nube invasivos con la privacidad:
-
-| Dimensión arquitectónica y operativa | UniversalDocsGrabber | Cloud SaaS (DocuWare / Dext / Rossum) | Heavy Enterprise DMS (Paperless-ngx / Mayan) | Clientes tradicionales (Thunderbird / Outlook) | Scripts ad-hoc (Fetchmail / Python) |
-|---|---|---|---|---|---|
-| **1. Ejecución y residencia de datos** | **100% Local-First** (`INV-LOCAL-01`), Zero-Egress, apto para Air-Gap | Servidores multiinquilino, subida obligatoria de documentos | Servidor autoalojado / daemon Docker, infraestructura dedicada | Cliente local, carece de pipeline de extracción | Estación local, ejecución CLI manual |
-| **2. Perímetro de seguridad y privilegios** | **Modo usuario sin privilegios** (`INV-SEC-02`, `RunAsInvoker`) | Límite de confianza de proveedor externo, riesgo compartido | Permisos Root/Docker, superficie de ataque web expuesta | Espacio de aplicación de escritorio sin privilegios | Según permisos del script ejecutor |
-| **3. Almacenamiento y depósito de credenciales** | **Windows Credential Vault** vía `keyring` (`INV-CRED-03`) | Base de datos SaaS centralizada, exposición de tokens | Variables de entorno en servidor o secretos en PostgreSQL | Almacén de contraseñas de perfil | Archivos en texto plano (`.netrc`, `.fetchmailrc`) |
-| **4. Motor OCR y extracción de texto** | **Pipeline integrado local Tesseract y Poppler** | Cloud Vision API / Motores OCR privativos en la nube | Contenedor Celery en servidor con Tesseract | Ninguno (requiere procesamiento manual externo) | Tuberías CLI externas manuales (`tesseract` CLI) |
-| **5. Normalización PDF multiformato** | **Automatizada** (Word vía `win32com`/`docx2pdf`, TXT, imágenes) | Conversores propietarios en servidor remoto | Demonio de LibreOffice / ImageMagick en servidor | Ninguna (guarda el adjunto sin modificar) | Ninguna o frágiles secuencias de scripts de shell |
-| **6. Motor de desduplicación** | **Hash de contenido criptográfico SHA-256** (`INV-HASH-05`) | Indexación en base de datos y chequeos heurísticos | Índice de sumas de verificación en base de datos | Ninguno (sobrescribe o añade sufijo numérico) | Ninguno o scripts manuales con `md5sum` |
-| **7. Complemento de revisión móvil** | **PWA estática saneada y redactada** (`INV-PWA-07`, 0 credenciales) | Aplicación móvil propietaria que exige sincronización | Frontend web (requiere VPN, proxy inverso o puerto) | Cliente IMAP móvil (expone credenciales del buzón) | Ninguno |
-| **8. Automatización y programación** | **Programador nativo en segundo plano** (15m–24h) con bloqueos | Sondeo continuo en la nube y webhooks | Cron del sistema Linux o tareas Celery | Activo solo mientras la GUI de escritorio está abierta | Crontab o Programador de tareas de Windows |
-| **9. Conformidad y gobernanza de privacidad** | **Conforme a RGPD/DSGVO por diseño** (cero encargados externos) | Exige contratos complejos de encargo de tratamiento (DPA/AVV) | Conforme a RGPD si se asegura la infraestructura propia | Depende del proveedor de correo | Local, pero auditabilidad no gestionada |
-| **10. Libertad de software y licencias** | **100% Permisiva MIT** + enlace dinámico LGPLv3 (`INV-LIC-08`) | Suscripción comercial propietaria ($$$/mes SaaS) | Código abierto (GPLv3 / AGPLv3) o núcleo abierto | MPL 2.0 (Thunderbird) / Privativo (Outlook) | Código abierto / Scripts sin mantenimiento |
+| Dimensión arquitectónica y operativa | UniversalDocsGrabber |
+|---|---|
+| **1. Ejecución y residencia de datos** | **100% Local-First** (`INV-LOCAL-01`), Zero-Egress, apto para Air-Gap |
+| **2. Perímetro de seguridad y privilegios** | **Modo usuario sin privilegios** (`INV-SEC-02`, `RunAsInvoker`) |
+| **3. Almacenamiento y depósito de credenciales** | **Windows Credential Vault** vía `keyring` (`INV-CRED-03`) |
+| **4. Motor OCR y extracción de texto** | **Pipeline integrado local Tesseract y Poppler** |
+| **5. Normalización PDF multiformato** | **Automatizada** (Word vía `win32com`/`docx2pdf`, TXT, imágenes) |
+| **6. Motor de desduplicación** | **Hash de contenido criptográfico SHA-256** (`INV-HASH-05`) |
+| **7. Complemento de revisión móvil** | **PWA estática saneada y redactada** (`INV-PWA-07`, 0 credenciales) |
+| **8. Automatización y programación** | **Programador nativo en segundo plano** (15m–24h) con bloqueos |
+| **9. Conformidad y gobernanza de privacidad** | **Conforme a RGPD/DSGVO por diseño** (cero encargados externos) |
+| **10. Libertad de software y licencias** | **100% Permisiva MIT** + enlace dinámico LGPLv3 (`INV-LIC-08`) |
 
 ---
 
@@ -525,4 +518,4 @@ La puesta a disposición de este software y su documentación asociada es a tít
 
 ### SLA de respuesta de seguridad
 
-Las vulnerabilidades y consultas de seguridad pueden comunicarse responsablemente a `security@open-bricks.org`, `security@ellmos.ai` o `support@lukasgeiger.com`. La recepción inicial se confirma en un plazo de **48 horas**, y la evaluación de gravedad y triaje se completan en **5 días hábiles**.
+Las vulnerabilidades y consultas de seguridad pueden comunicarse responsablemente a `kontakt@lukas-geiger-ai.de`. La recepción inicial se confirma en un plazo de **48 horas**, y la evaluación de gravedad y triaje se completan en **5 días hábiles**.

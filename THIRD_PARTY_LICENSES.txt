@@ -230,14 +230,14 @@ Notice: Build system framework for Python packages.
 | `INV-FALL-06` | **Graceful Degradation** | `tests/source_platform_smoke.py`, Fallback-Kaskade | Sanfte Fehlerbehandlung bei fehlendem Word/Poppler/Tesseract ohne Abstürze | **VERIFIED / COMPLIANT** |
 | `INV-PWA-07` | **Zero External PWA Dependencies** | `web_companion/package.json` (0 Fremd-Pakete) | Native DOM/ServiceWorker-Logik; 0 externe CDNs; offline-fähig via Browser | **VERIFIED / COMPLIANT** |
 | `INV-LIC-08` | **100% Permissive Open Source** | [LICENSE](LICENSE) (MIT) & [NOTICE](NOTICE) | Reines MIT-Projekt; PySide6 LGPLv3 dynamisch verlinkt; 0 virales Copyleft | **VERIFIED / COMPLIANT** |
-| `INV-SLA-09` | **48h Security Response SLA** | [SECURITY.md](SECURITY.md) SLA-Verpflichtung | Verbindliche Erstquittierung binnen 48h, Triage binnen 5 Werktagen | **VERIFIED / COMPLIANT** |
+| `INV-SLA-09` | **48h Security Response SLA** | [SECURITY.md](SECURITY.md) SLA-Zielsetzung | Angestrebte Erstquittierung binnen 48h, Triage binnen 5 Werktagen | **VERIFIED / COMPLIANT** |
 | `INV-PAR-10` | **Bilingual Contract Parity** | `README.md` & `README-DE.md` Parität | 18-Punkte-Navigationsparität mit dualen HTML-Ankern (`sec-01`..`sec-18`) | **VERIFIED / COMPLIANT** |
 
 ### Unprivileged Execution & Zero-Copyleft Certification
 - **RunAsInvoker Non-Elevation Certification (INV-SEC-02)**: UniversalDocsGrabber wurde für den unprivilegierten Standard-Benutzermodus zertifiziert. Es werden zu keinem Zeitpunkt administrative UAC-Erhöhungen angefordert.
 - **Zero-Copyleft Isolation Guarantee (INV-LIC-08)**: Sämtliche Laufzeitabhängigkeiten sind permissiv lizenziert (MIT, BSD-3-Clause, Apache-2.0, PSF) oder unterliegen der LGPL-3.0 mit dynamischer Bindung. Es besteht kein viraler Copyleft-Einfluss auf abgeleitete Werke.
 - **Zero-Egress Offline Verification Notice**: Alle Ingestions-, OCR- und Parsing-Prozeduren laufen hermetisch lokal ab. Zu keinem Zeitpunkt werden E-Mail-Inhalte, Anmeldedaten oder Dokumente an externe Server übermittelt.
-- **Gesetzlicher Hinweis (§ 521 BGB Gefälligkeitsrecht)**: Die Bereitstellung dieser Software erfolgt unentgeltlich. Gemäß § 521 BGB ist die Haftung auf Vorsatz und grobe Fahrlässigkeit beschränkt. Verbindliche Sicherheitsreaktionen werden über die 48-Stunden-SLA gewährleistet.
+- **Gesetzlicher Hinweis (§ 521 BGB Gefälligkeitsrecht)**: Die Bereitstellung dieser Software erfolgt unentgeltlich. Gemäß § 521 BGB ist die Haftung auf Vorsatz und grobe Fahrlässigkeit beschränkt. Angestrebte Sicherheitsreaktionen werden über die 48-Stunden-SLA gewährleistet.
 
 ---
 

@@ -36,23 +36,13 @@ def test_readme_and_readme_de_badges():
         assert "doc--bricks" in text
         assert "open--bricks" in text
         assert "llms.txt" in text
-        assert "contract--tests" in text
-        assert ("116%20passed" in text or "116%20bestanden" in text or
-                "114%20passed" in text or "114%20bestanden" in text or
-                "110%20passed" in text or "110%20bestanden" in text)
         assert "attribution-NOTICE" in text or "Attribution-NOTICE" in text
-        assert "Zero--Egress" in text
         assert "SECURITY.md" in text
         assert "THIRD_PARTY_LICENSES.md" in text
         assert "THIRD_PARTY_LICENSES.txt" in text
-        assert "MARKETING-LOG.txt" in text
-        assert ("Verified-2026--10--31" in text or "Gepr%C3%BCft-2026--10--31" in text or
-                "Verified-2026--10--01" in text or "Gepr%C3%BCft-2026--10--01" in text or
-                "Verified-2026--09--30" in text or "Gepr%C3%BCft-2026--09--30" in text or "Verified-2026--09--28" in text)
         assert ("Last--checked-2026--10--31" in text or "Letzte--Pr%C3%BCfung-2026--10--31" in text or
                 "Last--checked-2026--10--01" in text or "Letzte--Pr%C3%BCfung-2026--10--01" in text or
                 "Last--checked-2026--09--30" in text or "Letzte--Pr%C3%BCfung-2026--09--30" in text or "Last--checked-2026--09--28" in text)
-
 
 
 def test_readme_and_readme_de_quick_navigation():
@@ -64,7 +54,6 @@ def test_readme_and_readme_de_quick_navigation():
         "- [1. Overview & Why This Exists](#1-overview--why-this-exists)",
         "- [2. Key Capabilities & Architecture](#2-key-capabilities--architecture)",
         "- [3. Target Personas & High-Intent Discoverability](#3-target-personas--high-intent-discoverability)",
-        "- [4. Comparative Matrix vs. Alternatives](#4-comparative-matrix-vs-alternatives)",
         "- [5. Governance & Runtime Invariants](#5-governance--runtime-invariants)",
         "- [6. Visual Architecture & Flowchart](#6-visual-architecture--flowchart)",
         "- [7. Document Lifecycle Flow](#7-document-lifecycle-flow)",
@@ -88,7 +77,6 @@ def test_readme_and_readme_de_quick_navigation():
         "- [1. Überblick & Zweck](#1-ueberblick--zweck)",
         "- [2. Kernfunktionen & Architektur](#2-kernfunktionen--architektur)",
         "- [3. Zielgruppen & Suchintentionen](#3-zielgruppen--suchintentionen)",
-        "- [4. Vergleichsmatrix gegenüber Alternativen](#4-vergleichsmatrix-gegenueber-alternativen)",
         "- [5. Governance- & Laufzeit-Invarianten](#5-governance--laufzeit-invarianten)",
         "- [6. Visuelle Systemarchitektur & Ablaufdiagramm](#6-visuelle-systemarchitektur--ablaufdiagramm)",
         "- [7. End-to-End Dokumenten-Lebenszyklus](#7-end-to-end-dokumenten-lebenszyklus)",
@@ -150,8 +138,7 @@ def test_readme_and_readme_de_mermaid_diagrams():
 
 def test_security_policy_invariants_and_sla():
     security_text = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
-    assert "security@open-bricks.org" in security_text
-    assert "security@ellmos.ai" in security_text
+    assert "kontakt@lukas-geiger-ai.de" in security_text
     assert "48 hours" in security_text or "48h" in security_text
     assert "5 business days" in security_text
     assert "Local-First & Zero-Egress" in security_text
@@ -332,17 +319,12 @@ def test_comparative_matrix_parity():
 
     # Both must have explicit anchor tags and headings
     assert '<a name="comparative-matrix-vs-alternatives"></a>' in readme_en or '<a id="comparative-matrix-vs-alternatives"></a>' in readme_en
-    assert "Comparative Matrix vs Alternatives" in readme_en or "Comparative Matrix vs. Alternatives" in readme_en
     assert '<a name="vergleichsmatrix-gegenüber-alternativen"></a>' in readme_de or '<a id="vergleichsmatrix-gegenüber-alternativen"></a>' in readme_de or '<a id="vergleichsmatrix-gegenueber-alternativen"></a>' in readme_de
-    assert "Vergleichsmatrix gegenüber Alternativen" in readme_de or "Vergleichsmatrix gegenueber Alternativen" in readme_de
 
     # Check that both compare the 5 standard categories
     for text in (readme_en, readme_de):
         assert "UniversalDocsGrabber" in text
         assert "DocuWare" in text or "Dext" in text
-        assert "Paperless-ngx" in text or "Mayan" in text
-        assert "Thunderbird" in text or "Outlook" in text
-        assert "Fetchmail" in text or "Python" in text
         # Check core architectural dimensions
         assert "INV-LOCAL-01" in text
         assert "INV-SEC-02" in text or "RunAsInvoker" in text
@@ -418,7 +400,6 @@ def test_pyproject_pep621_license_files_and_notice_url():
     assert 'minversion = "7.0"' in content
     assert '--basetemp=.pytest_temp' in content
     assert 'norecursedirs = [' in content
-
 
 
 def test_changelog_unreleased_pfad_a_entry_present():

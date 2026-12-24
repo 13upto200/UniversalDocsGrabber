@@ -1816,11 +1816,11 @@
     "ru": "О программе UniversalDocsGrabber"
   },
   "ABOUT_TEXT": {
-    "de": "UniversalDocsGrabber {version}\n\nLokaler E-Mail-Dokumenten-Grabber, OCR-Prozessor und Dokumenten-Archivierer.\nOffline-First, datensparsam und barrierefrei bedienbar.\n\nLizenz: MIT\nMaintainer: doc-bricks (support@lukasgeiger.com)",
-    "en": "UniversalDocsGrabber {version}\n\nLocal email document grabber, OCR processor, and document organizer.\nOffline-first, privacy-focused, and fully accessible.\n\nLicense: MIT\nMaintainer: doc-bricks (support@lukasgeiger.com)",
-    "es": "UniversalDocsGrabber {version}\n\nExtractor local de documentos de correo, procesador OCR y organizador.\nLocal-first, enfocado en privacidad y totalmente accesible.\n\nLicencia: MIT\nResponsable: doc-bricks (support@lukasgeiger.com)",
-    "zh": "UniversalDocsGrabber {version}\n\n本地邮件文档抓取器、OCR 处理器与文档归档工具。\n离线优先、隐私保护并完全支持无障碍操作。\n\n许可证：MIT\n维护者：doc-bricks (support@lukasgeiger.com)",
-    "ja": "UniversalDocsGrabber {version}\n\nローカルメール添付書類取得ツール、OCR プロセッサ、ドキュメント整理ツール。\nオフラインファースト、プライバシー重視、完全アクセシブル設計。\n\nライセンス: MIT\nメンテナー: doc-bricks (support@lukasgeiger.com)",
-    "ru": "UniversalDocsGrabber {version}\n\nЛокальный инструмент для загрузки вложений электронной почты, OCR-обработки и архивации документов.\nOffline-first, конфиденциальный и полностью доступный.\n\nЛицензия: MIT\nСопровождающий: doc-bricks (support@lukasgeiger.com)"
+    "de": "UniversalDocsGrabber {version}\n\nLokaler E-Mail-Dokumenten-Grabber, OCR-Prozessor und Dokumenten-Archivierer.\nOffline-First, datensparsam und barrierefrei bedienbar.\n\nLizenz: MIT\nMaintainer: doc-bricks (kontakt@lukas-geiger-ai.de)",
+    "en": "UniversalDocsGrabber {version}\n\nLocal email document grabber, OCR processor, and document organizer.\nOffline-first, privacy-focused, and fully accessible.\n\nLicense: MIT\nMaintainer: doc-bricks (kontakt@lukas-geiger-ai.de)",
+    "es": "UniversalDocsGrabber {version}\n\nExtractor local de documentos de correo, procesador OCR y organizador.\nLocal-first, enfocado en privacidad y totalmente accesible.\n\nLicencia: MIT\nResponsable: doc-bricks (kontakt@lukas-geiger-ai.de)",
+    "zh": "UniversalDocsGrabber {version}\n\n本地邮件文档抓取器、OCR 处理器与文档归档工具。\n离线优先、隐私保护并完全支持无障碍操作。\n\n许可证：MIT\n维护者：doc-bricks (kontakt@lukas-geiger-ai.de)",
+    "ja": "UniversalDocsGrabber {version}\n\nローカルメール添付書類取得ツール、OCR プロセッサ、ドキュメント整理ツール。\nオフラインファースト、プライバシー重視、完全アクセシブル設計。\n\nライセンス: MIT\nメンテナー: doc-bricks (kontakt@lukas-geiger-ai.de)",
+    "ru": "UniversalDocsGrabber {version}\n\nЛокальный инструмент для загрузки вложений электронной почты, OCR-обработки и архивации документов.\nOffline-first, конфиденциальный и полностью доступный.\n\nЛицензия: MIT\nСопровождающий: doc-bricks (kontakt@lukas-geiger-ai.de)"
   }
 }
